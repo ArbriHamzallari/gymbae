@@ -8,19 +8,17 @@ import Testimonials from "./components/Testimonials";
 
 const App = () => {
   return (
-    <>
-    <Navbar />
-    <div className="w-full pt-20 px-6">
-    <HeroSection />
-    <FeatureSection />
-    <Workflow />
-    <Pricing />
-    <Testimonials />
-    <Footer />
+    <div className="min-h-screen bg-white text-slate-800">
+      <Navbar />
+      <main className="w-full pt-20 px-6">
+        <HeroSection />
+        <FeatureSection />
+        <Workflow />
+        <Pricing />
+        <Testimonials />
+        <Footer />
+      </main>
     </div>
-    
-
-    </>
-  )
-}
+  );
+};
 export default App;
